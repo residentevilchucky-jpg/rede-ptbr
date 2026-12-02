@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rede PT-BR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101820;color:white;font-family:Arial}
+header{background:#172b3a;padding:25px;text-align:center;border-bottom:3px solid #e63946}
+h1{margin:0;font-size:30px}
+header p{color:#ddd}
+nav{display:flex;justify-content:center;flex-wrap:wrap;background:#203746;padding:12px;gap:20px}
+nav a{color:white;text-decoration:none;font-weight:bold}
+main{padding:20px;max-width:1000px;margin:auto}
+h2{color:#f1c75b;border-bottom:1px solid #455866;padding-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.card{background:#203746;border-radius:8px;padding:20px;text-decoration:none;color:white;display:block;border:1px solid #40596b}
+.card:focus,.card:hover{border:2px solid #f1c75b}
+.card strong{font-size:20px}
+.card p{color:#ccc;font-size:14px}
+footer{text-align:center;padding:25px;color:#aaa;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>REDE PT-BR</h1>
+<p>Seu portal de entretenimento brasileiro</p>
+</header>
+<nav>
+<a href="#filmes">FILMES</a>
+<a href="#series">SÉRIES</a>
+<a href="#canais">CANAIS</a>
+</nav>
+<main>
+<section id="filmes">
+<h2>🎬 Filmes</h2>
+<div class="grid">
+<a class="card" href="https://www.pluto.tv/br/">
+<strong>Pluto TV</strong>
+<p>Filmes gratuitos e canais.</p>
+</a>
+<a class="card" href="https://www.plex.tv/pt-br/">
+<strong>Plex</strong>
+<p>Filmes e entretenimento.</p>
+</a>
+<a class="card" href="https://www.youtube.com/">
+<strong>YouTube</strong>
+<p>Filmes e vídeos oficiais.</p>
+</a>
+</div>
+</section>
+<section id="series">
+<h2>📺 Séries</h2>
+<div class="grid">
+<a class="card" href="https://www.pluto.tv/br/">
+<strong>Séries Pluto TV</strong>
+<p>Programação disponível gratuitamente.</p>
+</a>
+<a class="card" href="https://www.plex.tv/pt-br/">
+<strong>Séries Plex</strong>
+<p>Catálogo da plataforma.</p>
+</a>
+</div>
+</section>
+<section id="canais">
+<h2>📡 Canais</h2>
+<div class="grid">
+<a class="card" href="https://www.pluto.tv/br/">
+<strong>TV ao vivo</strong>
+<p>Canais disponíveis na Pluto TV.</p>
+</a>
+<a class="card" href="https://www.youtube.com/">
+<strong>Canais YouTube</strong>
+<p>Transmissões oficiais.</p>
+</a>
+</div>
+</section>
+</main>
+<footer>
+Rede PT-BR © 2026<br>
+Portal de acesso a serviços oficiais.
+</footer>
+</body>
+</html>
+
